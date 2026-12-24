@@ -1,5 +1,5 @@
 {
-  "originHash" : "79a417a52e937080e7dfcf4bb44fe466d73f88de486fd2fa65d10c0902abb054",
+  "originHash" : "e81795e57778fa6aecc79e2a2f79eda96ef7dc223d7e727e23d18a1c15bcffe6",
   "pins" : [
     {
       "identity" : "eudi-lib-ios-iso18013-data-model",
@@ -69,8 +69,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/apple/swift-crypto.git",
       "state" : {
-        "revision" : "6f70fa9eab24c1fd982af18c281c4525d05e3095",
-        "version" : "4.2.0"
+        "revision" : "da9d28d69ebe3894b18376c8f2395c2f37b8448f",
+        "version" : "4.5.2"
       }
     },
     {
